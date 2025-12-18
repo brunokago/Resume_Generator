@@ -238,10 +238,10 @@ Potential features to add:
 ## 🌐 Deployment (GitHub Pages)
 
 1. The workflow at [.github/workflows/deploy.yml](.github/workflows/deploy.yml) builds the Vite app and deploys the `dist` folder to GitHub Pages on every push to the `main` branch.
-2. The Vite base path is set to a relative value in [vite.config.js](vite.config.js) so assets load correctly under the Pages subpath.
+2. The Vite base path is set to `/Resume_Generator/` in [vite.config.js](vite.config.js) to match the repository name so assets load correctly under `https://<username>.github.io/Resume_Generator/`.
 3. In your repository, open **Settings → Pages** and ensure the source is set to **GitHub Actions**.
 4. If your default branch is not `main`, update the `branches` list in [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
-5. After a successful run, your site will be available at `https://<username>.github.io/<repo>/` (or your custom domain if configured).
+5. After a successful run, your site will be available at `https://brunokago.github.io/Resume_Generator/` (or your custom domain if configured).
 
 ## 📄 License
 
